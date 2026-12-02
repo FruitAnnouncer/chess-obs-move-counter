@@ -42,28 +42,7 @@ You can open either file on GitHub to inspect the source code before using it. T
 
 **Chrome users:** If userscripts are blocked, open `chrome://extensions/`, select **Details** for Tampermonkey and enable **Allow User Scripts** (if available). This permission allows Tampermonkey to execute user-provided code; only enable scripts you trust. The exact setting may vary depending on your browser version.
 
-### 2. Configure Python in OBS
-
-1. Install a compatible version of [Python](https://www.python.org/downloads/) if you do not already have one. On 64-bit Windows, use a 64-bit Python installation.
-2. In OBS, open **Tools → Scripts → Python Settings**.
-3. Set the Python installation path to the folder containing `python.exe`, not to the executable itself.
-4. Restart OBS if necessary and confirm that Python is loaded.
-
-If you do not know where Python is installed, open Windows Command Prompt and run:
-
-```cmd
-py -0p
-```
-
-Alternatively, if `python` is available on your PATH:
-
-```cmd
-python -c "import sys; print(sys.base_prefix)"
-```
-
-The second command prints the base installation directory. OBS supports different Python versions depending on the OBS release, so check that your installed version is compatible rather than assuming the newest Python version will work. See the [OBS scripting documentation](https://docs.obsproject.com/scripting.html) for more information.
-
-### 3. Add the move counter to OBS
+### 2. Add the move counter to OBS
 
 1. In your OBS scene, add a **Text (GDI+)** source on Windows. Name it `Move Counter` or anything you like.
 2. Open **Tools → Scripts**.
